@@ -1,4 +1,4 @@
-## Hi there 👋
+In this world... Is the destiny of mankind controlled by some... transcendental entity, or law? Is it like the hand of God hovering above? At least it is true; that man has no control —even over his own will...
 
 <!--
 **FreeTile/FreeTile** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
